@@ -17,7 +17,6 @@
 <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-{% if page.ticker %}{% include ticker.html %}{% endif %}
 {% include nav.html %}
 {{ content }}
 {% include closing.html %}
